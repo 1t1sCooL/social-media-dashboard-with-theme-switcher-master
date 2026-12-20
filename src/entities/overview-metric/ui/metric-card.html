@@ -1,0 +1,6 @@
+<h3 class="metric-card__label">{{ metric().label }}</h3>
+<app-platform-icon class="metric-card__icon" [platform]="metric().platform" />
+<p class="metric-card__value">{{ value() }}</p>
+<app-trend-indicator class="metric-card__change" [direction]="metric().change.direction">
+  {{ metric().change.value }}%
+</app-trend-indicator>

@@ -1,0 +1,48 @@
+:root {
+  --color-up: hsl(163 72% 41%);
+  --color-down: hsl(356 69% 56%);
+
+  --color-facebook: hsl(208 92% 53%);
+  --color-twitter: hsl(203 89% 53%);
+  --color-instagram: linear-gradient(to right, hsl(37 97% 70%), hsl(5 77% 71%), hsl(329 70% 58%));
+  --color-youtube: hsl(348 97% 39%);
+
+  --toggle-gradient: linear-gradient(to right, hsl(210 79% 56%), hsl(146 68% 55%));
+
+  --font-family: 'Inter', system-ui, -apple-system, 'Segoe UI', sans-serif;
+}
+
+:root,
+:root[data-theme='dark'] {
+  color-scheme: dark;
+  --color-bg: hsl(230 17% 14%);
+  --color-bg-top: hsl(232 19% 15%);
+  --color-card: hsl(228 28% 20%);
+  --color-card-hover: hsl(228 26% 27%);
+  --color-text-muted: hsl(230 22% 74%);
+  --color-text-toggle: hsl(230 22% 74%);
+  --color-text-strong: hsl(0 0% 100%);
+  --color-text-overview: hsl(0 0% 100%);
+  --color-divider: hsl(228 28% 24%);
+  --toggle-track: var(--toggle-gradient);
+  --toggle-knob: var(--color-card);
+  --toggle-knob-hover: var(--color-card-hover);
+  --toggle-knob-shift: 0rem;
+}
+
+:root[data-theme='light'] {
+  color-scheme: light;
+  --color-bg: hsl(0 0% 100%);
+  --color-bg-top: hsl(225 100% 98%);
+  --color-card: hsl(227 47% 96%);
+  --color-card-hover: hsl(232 33% 91%);
+  --color-text-muted: hsl(228 12% 44%);
+  --color-text-toggle: hsl(230 12% 56%);
+  --color-text-strong: hsl(230 17% 14%);
+  --color-text-overview: hsl(228 12% 44%);
+  --color-divider: hsl(230 22% 84%);
+  --toggle-track: hsl(230 22% 74%);
+  --toggle-knob: hsl(225 100% 98%);
+  --toggle-knob-hover: hsl(225 100% 98%);
+  --toggle-knob-shift: 1.5rem;
+}

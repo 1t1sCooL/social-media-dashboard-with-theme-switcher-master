@@ -1,0 +1,45 @@
+:host {
+  display: grid;
+  grid-template-columns: 1fr auto;
+  grid-template-rows: 1.25rem auto;
+  row-gap: 1.5375rem;
+  align-content: start;
+  align-items: center;
+  height: 7.8125rem;
+  padding: 1.625rem 1.875rem 0 1.5rem;
+  border-radius: 0.3125rem;
+  background: var(--color-card);
+}
+
+:host(:hover) {
+  background: var(--color-card-hover);
+}
+
+.metric-card__label {
+  color: var(--color-text-muted);
+  font-size: 0.875rem;
+  font-weight: 700;
+  line-height: 1.2;
+}
+
+.metric-card__icon {
+  justify-self: end;
+}
+
+.metric-card__value {
+  color: var(--color-text-strong);
+  font-size: 2rem;
+  font-weight: 700;
+  line-height: 1;
+}
+
+.metric-card__change {
+  align-self: end;
+  margin-block-end: 0.0625rem;
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  :host {
+    transition: background-color 0.2s ease;
+  }
+}

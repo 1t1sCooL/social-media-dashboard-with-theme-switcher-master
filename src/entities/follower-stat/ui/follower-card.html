@@ -1,0 +1,11 @@
+<p class="follower-card__account">
+  <app-platform-icon [platform]="stat().platform" />
+  <span>{{ stat().handle }}</span>
+</p>
+<p class="follower-card__total">
+  <span class="follower-card__count">{{ count() }}</span>
+  <span class="follower-card__unit">{{ stat().unit }}</span>
+</p>
+<app-trend-indicator class="follower-card__today" [direction]="stat().today.direction">
+  {{ stat().today.value }} Today
+</app-trend-indicator>

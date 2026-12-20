@@ -1,0 +1,59 @@
+:host {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.8125rem;
+}
+
+.theme-toggle__label {
+  color: var(--color-text-toggle);
+  font-size: 0.875rem;
+  font-weight: 700;
+  line-height: 1.2;
+  cursor: pointer;
+}
+
+.theme-toggle__switch {
+  position: relative;
+  flex-shrink: 0;
+  width: 3rem;
+  height: 1.5rem;
+  padding: 0;
+  border: 0;
+  border-radius: 0.75rem;
+  background: var(--toggle-track);
+  cursor: pointer;
+}
+
+:host(:hover) .theme-toggle__switch {
+  background: var(--toggle-gradient);
+}
+
+.theme-toggle__switch:focus-visible {
+  outline: 0.125rem solid var(--color-text-strong);
+  outline-offset: 0.1875rem;
+}
+
+.theme-toggle__knob {
+  position: absolute;
+  inset-block-start: 0.1875rem;
+  inset-inline-start: 0.1875rem;
+  width: 1.125rem;
+  height: 1.125rem;
+  border-radius: 50%;
+  background: var(--toggle-knob);
+  transform: translateX(var(--toggle-knob-shift));
+}
+
+:host(:hover) .theme-toggle__knob {
+  background: var(--toggle-knob-hover);
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  .theme-toggle__switch,
+  .theme-toggle__knob {
+    transition:
+      background-color 0.2s ease,
+      transform 0.25s ease;
+  }
+}

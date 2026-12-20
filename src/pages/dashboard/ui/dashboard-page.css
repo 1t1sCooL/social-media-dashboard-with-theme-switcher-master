@@ -1,0 +1,45 @@
+:host {
+  position: relative;
+  isolation: isolate;
+  display: flex;
+  flex-direction: column;
+  min-height: 100vh;
+  min-height: 100dvh;
+}
+
+:host::before {
+  position: absolute;
+  z-index: -1;
+  inset: 0 0 auto;
+  height: 15.3125rem;
+  border-radius: 0 0 1.25rem 1.25rem;
+  background: var(--color-bg-top);
+  content: '';
+}
+
+.dashboard-page__main {
+  padding-block: 2.875rem 1.25rem;
+}
+
+.dashboard-page__overview {
+  display: block;
+  margin-block-start: 2.9375rem;
+}
+
+.dashboard-page__footer {
+  margin-block-start: auto;
+}
+
+@media (max-width: 40em) {
+  :host::before {
+    height: 14.625rem;
+  }
+
+  .dashboard-page__main {
+    padding-block: 2.75rem 0;
+  }
+
+  .dashboard-page__overview {
+    margin-block-start: 2.8125rem;
+  }
+}

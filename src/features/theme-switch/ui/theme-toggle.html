@@ -1,0 +1,11 @@
+<label class="theme-toggle__label" for="theme-switch">Dark Mode</label>
+<button
+  id="theme-switch"
+  class="theme-toggle__switch"
+  type="button"
+  role="switch"
+  [attr.aria-checked]="store.isDark()"
+  (click)="store.toggle()"
+>
+  <span class="theme-toggle__knob"></span>
+</button>

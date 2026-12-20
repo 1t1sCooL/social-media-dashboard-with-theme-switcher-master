@@ -1,0 +1,18 @@
+:host {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.25rem;
+  color: var(--color-up);
+  font-size: 0.75rem;
+  font-weight: 700;
+  line-height: 1.2;
+}
+
+:host([data-direction='down']) {
+  color: var(--color-down);
+}
+
+.trend__icon {
+  display: block;
+  flex-shrink: 0;
+}
