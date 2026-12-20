@@ -38,7 +38,7 @@ Users should be able to:
 
 ### Links
 
-- Solution URL: [Vercel](https://social-media-dashboard-with-theme-switcher-master.vercel.app/)
+- Solution URL: [Vercel](https://social-media-dashboard-with-theme-s-psi.vercel.app/)
 - Live Site URL: [mmalabugin.ru/SocialMediaDashboardWithThemeSwitcher](https://mmalabugin.ru/SocialMediaDashboardWithThemeSwitcher/)
 
 ## My process
