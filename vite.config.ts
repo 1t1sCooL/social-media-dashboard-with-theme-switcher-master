@@ -7,7 +7,7 @@ import nitro from '@analogjs/vite-plugin-nitro';
 import { defineConfig } from 'vite';
 
 export default defineConfig(() => ({
-  // base: '/SocialMediaDashboard/',
+  // base: '/SocialMediaDashboardWithThemeSwitcher/',
   build: {
     target: ['es2022'],
   },
